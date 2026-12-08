@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b5c7a,100:5BCEFA&height=120&section=header&text=mangomono&fontSize=42&fontColor=ffffff&fontAlignY=68" alt="mangomono" />
+<img src="banner.gif" alt="Mono" width="100%" />
 
 <img src="blahaj-rain.gif" alt="it's raining blahaj" width="100%" />
 
@@ -47,7 +47,7 @@ building [**OnomiumROM**](https://github.com/monoyuh/OnomiumROM) for the redmi n
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,rust,go,java,linux,bash,git,docker,android&theme=dark" alt="stack" />
+<img src="https://skillicons.dev/icons?i=c,kotlin,java,rust,linux,bash,git&theme=dark" alt="stack" />
 
 </div>
 

@@ -8,7 +8,7 @@
 [![views](https://komarev.com/ghpvc/?username=monoyuh&label=views&color=5BCEFA&style=for-the-badge)](https://github.com/monoyuh)
 [![repos](https://img.shields.io/badge/repos-104-2ea44f?style=for-the-badge&logo=github)](https://github.com/monoyuh?tab=repositories)
 
-<img src="https://readme-typing-svg.demolab.com/?lines=android%20roms;custom%20kernels;blahaj%20enjoyer;tiny%20linux%20distro;breaking%20things&font=Fira+Code&center=true&width=520&height=40&color=5BCEFA&vCenter=true&pause=900&speed=70" alt="typing" />
+<img src="gradient-bar.svg" alt="" width="100%" height="14" />
 
 **estonia 🇪🇪**
 

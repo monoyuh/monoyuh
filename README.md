@@ -41,11 +41,54 @@ building [**OnomiumROM**](https://github.com/monoyuh/OnomiumROM) for the redmi n
 
 </details>
 
+### roadmap
+
+- [x] device tree + vendor for ginkgo
+- [x] OnomiumNEXT kernel boots
+- [x] split into a multi-repo ecosystem
+- [x] docs + patches
+- [ ] first full rom build boots
+- [ ] flash + daily-driver test
+- [ ] v1 release
+- [ ] 73hz dtbo polish
+
+### devices
+
+| device | codename | state |
+|---|---|---|
+| redmi note 8 / 8t | ginkgo | main target |
+| redmi note 8 variants | willow | planned |
+| sm6125 platform | trinket-common | shared base |
+
 ### stack
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=c,kotlin,java,rust,linux,bash,git&theme=dark" alt="stack" />
+
+</div>
+
+<details>
+<summary><b>how to flash</b></summary>
+
+```bash
+adb reboot bootloader
+fastboot flash boot boot.img
+fastboot flash dtbo dtbo.img   # 73hz build only — 74/75 breaks touch
+fastboot reboot
+```
+
+back up `boot` and `dtbo` first.
+
+</details>
+
+### activity
+
+<div align="center">
+
+[![commits/yr](https://img.shields.io/github/commit-activity/y/monoyuh/OnomiumROM?style=for-the-badge&label=commits%2Fyr&color=5BCEFA)](https://github.com/monoyuh/OnomiumROM)
+[![last commit](https://img.shields.io/github/last-commit/monoyuh/OnomiumROM?style=for-the-badge&label=last%20commit&color=0e75b6)](https://github.com/monoyuh/OnomiumROM)
+[![release](https://img.shields.io/github/v/release/monoyuh/OnomiumROM?style=for-the-badge&label=release&color=5BCEFA)](https://github.com/monoyuh/OnomiumROM/releases)
 
 </div>
 
@@ -72,6 +115,6 @@ building [**OnomiumROM**](https://github.com/monoyuh/OnomiumROM) for the redmi n
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5BCEFA,100:0b5c7a&height=80&section=footer" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=shark&color=0:0b5c7a,100:5BCEFA&height=60&section=footer" alt="" />
 
 <div align="center"><sub>breaking things since forever</sub></div>

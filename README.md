@@ -68,30 +68,6 @@ building [**OnomiumROM**](https://github.com/monoyuh/OnomiumROM) for the redmi n
 
 </div>
 
-<details>
-<summary><b>how to flash</b></summary>
-
-```bash
-adb reboot bootloader
-fastboot flash boot boot.img
-fastboot flash dtbo dtbo.img   # 73hz build only — 74/75 breaks touch
-fastboot reboot
-```
-
-back up `boot` and `dtbo` first.
-
-</details>
-
-### activity
-
-<div align="center">
-
-[![commits/yr](https://img.shields.io/github/commit-activity/y/monoyuh/OnomiumROM?style=for-the-badge&label=commits%2Fyr&color=5BCEFA)](https://github.com/monoyuh/OnomiumROM)
-[![last commit](https://img.shields.io/github/last-commit/monoyuh/OnomiumROM?style=for-the-badge&label=last%20commit&color=0e75b6)](https://github.com/monoyuh/OnomiumROM)
-[![release](https://img.shields.io/github/v/release/monoyuh/OnomiumROM?style=for-the-badge&label=release&color=5BCEFA)](https://github.com/monoyuh/OnomiumROM/releases)
-
-</div>
-
 ### stats
 
 <div align="center">
@@ -114,7 +90,3 @@ back up `boot` and `dtbo` first.
 ![contributions](https://ghchart.rshah.org/5BCEFA/monoyuh)
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=shark&color=0:0b5c7a,100:5BCEFA&height=60&section=footer" alt="" />
-
-<div align="center"><sub>breaking things since forever</sub></div>

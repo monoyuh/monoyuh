@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="blahaj-rain.gif" alt="Mono" width="100%" />
+<img src="mono-blahaj.gif" alt="Mono" width="100%" />
 
 [![followers](https://img.shields.io/github/followers/monoyuh?label=follow&style=for-the-badge&logo=github&color=181717)](https://github.com/monoyuh)
 [![views](https://komarev.com/ghpvc/?username=monoyuh&label=views&color=5BCEFA&style=for-the-badge)](https://github.com/monoyuh)

@@ -66,11 +66,23 @@ Plus a curated index of **62 reference forks** (ginkgo/SM6125 kernels, device tr
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=monoyuh&show_icons=true&hide_border=true&theme=tokyonight&count_private=true&include_all_commits=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=monoyuh&layout=compact&hide_border=true&theme=tokyonight&langs_count=8)
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=monoyuh&theme=tokyonight&hide_border=true)
+![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=monoyuh&theme=tokyonight)
 
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=monoyuh&theme=tokyo-night&hide_border=true&area=true)
+<table>
+  <tr>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=monoyuh&theme=tokyonight" alt="stats" /></td>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=monoyuh&theme=tokyonight" alt="languages by repo" /></td>
+  </tr>
+  <tr>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=monoyuh&theme=tokyonight" alt="languages by commit" /></td>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=monoyuh&theme=tokyonight&utcOffset=2" alt="productive time" /></td>
+  </tr>
+</table>
+
+![Streak](https://streak-stats.demolab.com/?user=monoyuh&theme=tokyonight&hide_border=true)
+
+#### Contribution graph
+![Contributions](https://ghchart.rshah.org/409ba5/monoyuh)
 
 <i>breaking things since forever — now rebuilding them too.</i>
 

@@ -1,12 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,100:0e75b6&height=120&section=header&text=mangomono&fontSize=42&fontColor=ffffff&fontAlignY=68" alt="mangomono" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b5c7a,100:5BCEFA&height=120&section=header&text=mangomono&fontSize=42&fontColor=ffffff&fontAlignY=68" alt="mangomono" />
+
+<img src="blahaj-rain.gif" alt="it's raining blahaj" width="100%" />
 
 [![followers](https://img.shields.io/github/followers/monoyuh?label=follow&style=for-the-badge&logo=github&color=181717)](https://github.com/monoyuh)
-[![views](https://komarev.com/ghpvc/?username=monoyuh&label=views&color=0e75b6&style=for-the-badge)](https://github.com/monoyuh)
+[![views](https://komarev.com/ghpvc/?username=monoyuh&label=views&color=5BCEFA&style=for-the-badge)](https://github.com/monoyuh)
 [![repos](https://img.shields.io/badge/repos-104-2ea44f?style=for-the-badge&logo=github)](https://github.com/monoyuh?tab=repositories)
 
-**android roms · kernels · tiny linux** · estonia 🇪🇪
+<img src="https://readme-typing-svg.demolab.com/?lines=android%20roms;custom%20kernels;blahaj%20enjoyer;tiny%20linux%20distro;breaking%20things&font=Fira+Code&center=true&width=520&height=40&color=5BCEFA&vCenter=true&pause=900&speed=70" alt="typing" />
+
+**estonia 🇪🇪**
 
 </div>
 
@@ -41,16 +45,11 @@ building [**OnomiumROM**](https://github.com/monoyuh/OnomiumROM) for the redmi n
 
 ### stack
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnubash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=c,cpp,rust,go,java,linux,bash,git,docker,android&theme=dark" alt="stack" />
+
+</div>
 
 ### stats
 
@@ -71,10 +70,10 @@ building [**OnomiumROM**](https://github.com/monoyuh/OnomiumROM) for the redmi n
 
 ![streak](https://streak-stats.demolab.com/?user=monoyuh&theme=tokyonight&hide_border=true)
 
-![contributions](https://ghchart.rshah.org/409ba5/monoyuh)
+![contributions](https://ghchart.rshah.org/5BCEFA/monoyuh)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:3DDC84&height=80&section=footer" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5BCEFA,100:0b5c7a&height=80&section=footer" alt="" />
 
 <div align="center"><sub>breaking things since forever</sub></div>

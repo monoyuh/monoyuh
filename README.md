@@ -5,6 +5,7 @@
 [![followers](https://img.shields.io/github/followers/monoyuh?label=follow&style=for-the-badge&logo=github&color=181717)](https://github.com/monoyuh)
 [![views](https://komarev.com/ghpvc/?username=monoyuh&label=views&color=5BCEFA&style=for-the-badge)](https://github.com/monoyuh)
 [![repos](https://img.shields.io/badge/repos-104-2ea44f?style=for-the-badge&logo=github)](https://github.com/monoyuh?tab=repositories)
+[![site](https://img.shields.io/badge/site-monomeow.tech-5BCEFA?style=for-the-badge)](https://monomeow.tech)
 
 <img src="gradient-bar.svg" alt="" width="100%" height="14" />
 

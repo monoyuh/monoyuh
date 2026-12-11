@@ -5,6 +5,7 @@
 [![followers](https://img.shields.io/github/followers/monoyuh?label=follow&style=for-the-badge&logo=github&color=181717)](https://github.com/monoyuh)
 [![views](https://komarev.com/ghpvc/?username=monoyuh&label=views&color=5BCEFA&style=for-the-badge)](https://github.com/monoyuh)
 [![repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmonoyuh&query=%24.public_repos&label=repos&color=2ea44f&style=for-the-badge&logo=github)](https://github.com/monoyuh?tab=repositories)
+[![commits](https://img.shields.io/badge/commits-2052-5BCEFA?style=for-the-badge&logo=github)](https://github.com/search?q=author%3Amonoyuh&type=commits)
 [![site](https://img.shields.io/badge/site-monomeow.tech-5BCEFA?style=for-the-badge)](https://monomeow.tech)
 
 <img src="gradient-bar.svg" alt="" width="100%" height="14" />
@@ -30,7 +31,7 @@ building [**OnomiumROM**](https://github.com/monoyuh/OnomiumROM) for the redmi n
 | [**monara-linux**](https://github.com/monoyuh/monara-linux) | minimal linux distro |
 
 <details>
-<summary><b>the whole OnomiumROM ecosystem (42 repos)</b></summary>
+<summary><b>the whole OnomiumROM ecosystem (39 repos)</b></summary>
 
 **core** — `OnomiumROM` · `onomium-manifest` · `onomium-ci` · `onomium-docs` · `onomium-wiki` · `onomium-build-scripts` · `onomium-patches` · `onomium-docker` · `onomium-blob-extractor` · `onomium-flash-tools` · `onomium-releaser` · `onomium-benchmarks` · `onomium-ota`
 **device & vendor** — `android_device_xiaomi_ginkgo` · `android_device_xiaomi_sm6125-common` · `android_device_xiaomi_willow` · `android_device_xiaomi_trinket-common` · `android_vendor_xiaomi` · `android_vendor_xiaomi_willow` · `android_vendor_xiaomi_firmware` · `onomium-sepolicy-ginkgo` · `onomium-sepolicy-sm6125`

@@ -1,0 +1,40 @@
+name: refresh profile stats
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update commit counter
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          commits=$(gh api -H 'Accept: application/vnd.github+json' 'search/commits?q=author%3Amonoyuh&per_page=1' --jq '.total_count')
+          python3 - "$commits" <<'PY'
+          import pathlib, re, sys
+          commits = sys.argv[1]
+          path = pathlib.Path('README.md')
+          text = path.read_text()
+          badge = f'[![commits](https://img.shields.io/badge/commits-{commits}-5BCEFA?style=for-the-badge&logo=github)](https://github.com/search?q=author%3Amonoyuh&type=commits)'
+          text, n = re.subn(r'\[!\[commits\]\([^)]*\)\]\([^)]*\)', badge, text)
+          if n != 1:
+              raise SystemExit(f'expected 1 commits badge, found {n}')
+          path.write_text(text)
+          PY
+      - name: Commit changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: refresh profile commit counter'
+            git push
+          fi

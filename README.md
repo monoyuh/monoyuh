@@ -5,7 +5,7 @@
 <a href="https://github.com/monoyuh"><img src="https://img.shields.io/github/followers/monoyuh?label=follow&style=for-the-badge&logo=github&color=041c2c" alt="followers" /></a>
 <a href="https://github.com/monoyuh"><img src="https://komarev.com/ghpvc/?username=monoyuh&label=views&color=5BCEFA&style=for-the-badge" alt="views" /></a>
 <a href="https://github.com/monoyuh?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmonoyuh&query=%24.public_repos&label=repos&color=F5A9B8&style=for-the-badge&logo=github" alt="repos" /></a>
-[![commits](https://img.shields.io/badge/commits-2884-5BCEFA?style=for-the-badge&logo=github)](https://github.com/search?q=author%3Amonoyuh&type=commits)
+[![commits](https://img.shields.io/badge/commits-2881-5BCEFA?style=for-the-badge&logo=github)](https://github.com/search?q=author%3Amonoyuh&type=commits)
 <a href="https://monomeow.tech"><img src="https://img.shields.io/badge/site-monomeow.tech-041c2c?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="site" /></a>
 
 <img src="ocean-bar.svg" alt="" width="100%" height="18" />
